@@ -27,7 +27,6 @@ import {
 } from '../services/api';
 import type {
     TailscaleStatus,
-    TailscalePeer,
     NetworkInfo,
     TCPTestResult,
     RTSPTestResult,
